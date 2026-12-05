@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星落 SMP | 正式上线</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="starCanvas"></canvas>
+    <nav class="navbar">
+        <div class="nav-logo">星落 SMP</div>
+        <div class="nav-links">
+            <a href="#about">关于</a>
+            <a href="#server">服务器</a>
+            <a href="#guide">启程</a>
+            <a href="#feature">互联生态</a>
+            <a href="#rule">公约</a>
+            <a href="#status">状态</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-sub">STARFALL SMP</p>
+            <h1 class="hero-title">星落 SMP<br>正式上线</h1>
+            <p class="hero-desc">Java & 基岩互通生存服 · 离线验证可直接进入</p>
+            <div class="hero-actions">
+                <button class="btn-primary" id="copyJava">复制 Java 地址</button>
+                <button class="btn-secondary" id="copyBE">复制基岩地址</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="section-num">01</div>
+        <h2>属于我们的生存国度</h2>
+        <p>星落 SMP 由专业维护团队长期运营，稳定、规范、重视每一位玩家的生存体验。我们搭建跨端互通的生存世界，打通 Java 版与基岩版的壁垒，不分设备，一同探索。</p>
+    </section>
+
+    <section id="server" class="section">
+        <div class="section-num">02</div>
+        <h2>接入信息</h2>
+        <div class="card-grid">
+            <div class="glass-card">
+                <h3>Java 版</h3>
+                <p>地址：<span class="ip">xinluo.vemc.cc</span></p>
+                <p>兼容范围：1.8 ~ 26.3（理论全支持）</p>
+            </div>
+            <div class="glass-card">
+                <h3>基岩版</h3>
+                <p>地址：<span class="ip">xtdmc.top</span></p>
+                <p>端口：29201</p>
+                <p>兼容范围：26.30 ~ 26.51（理论全支持）</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="guide" class="section">
+        <div class="section-num">03</div>
+        <h2>注册 & 登录教程</h2>
+        <div class="glass-card">
+            <p>进服后在聊天栏输入：<code>/reg 你的密码 重复密码</code></p>
+            <p>再次登录：<code>/l 你的密码</code></p>
+            <p class="warn">⚠️ 密码请自行保管，遗忘不提供找回服务。</p>
+        </div>
+    </section>
+
+    <section id="feature" class="section">
+        <div class="section-num">04</div>
+        <h2>群服互通生态</h2>
+        <div class="glass-card">
+            <ul>
+                <li>游戏公屏 ↔ QQ 群双向实时聊天同步</li>
+                <li>玩家进服、退服自动推送至 QQ 群</li>
+                <li>群内指令可直接查询服务器在线状态、在线玩家</li>
+                <li>公告同步推送，线上社区和游戏世界融为一体</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="rule" class="section">
+        <div class="section-num">05</div>
+        <h2>服务器公约</h2>
+        <div class="glass-card">
+            <p>严禁使用外挂、矿透、透视、自动挖矿、破坏平衡性的辅助模组、违规材质包。</p>
+            <p>一经核查确认，将执行 IP 封禁处理。维护公平生存环境，需要所有人一起遵守。</p>
+        </div>
+    </section>
+
+    <section id="status" class="section">
+        <div class="section-num">06</div>
+        <h2>服务器在线状态</h2>
+        <div class="glass-card">
+            <div id="motd-info">正在查询服务器状态……</div>
+            <div id="player-list"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>星落 SMP · Starfall SMP | 用心运营的互通生存服务器</p>
+    </footer>
+
+    <button class="music-btn" id="musicBtn">♪</button>
+    <audio id="bgm" loop>
+        <!-- 你把 3 Strikes.mp3 放到同目录，取消下面注释 -->
+        <!-- <source src="3 Strikes.mp3" type="audio/mpeg"> -->
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
